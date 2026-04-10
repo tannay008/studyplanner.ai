@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Local Environment Variables (SENSITIVE)
+.env
+backend/.env
+frontend/.env
+
+# Local Databases
+*.sqlite
+database.sqlite
+backend/database.sqlite
+
+# Build Output
+dist/
+frontend/dist/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# Automation Scripts (Optional - exclude if repo is only for deployment)
+clean_start.js
+setup_persistence.bat
+silent_launch.vbs
+start.bat
